@@ -1,4 +1,4 @@
-- `bool` [Player.IsHiddenFrom(this Player source, Player target)](IsHiddenFrom)
+- `bool` [Player.IsHiddenFrom(Player target)](IsHiddenFrom)
 - `IEnumerable<int>` [Player.HiddenFrom()](HiddenFrom)
 - `void` [Player.HidePlayer(Player target)](HidePlayer)
 - `void` [Player.ShowPlayer(Player target)](ShowPlayer)
