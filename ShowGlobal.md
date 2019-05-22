@@ -1,0 +1,1 @@
+Shows the player to everyone.
