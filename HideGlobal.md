@@ -1,0 +1,1 @@
+Hides the player from everyone.
