@@ -1,0 +1,1 @@
+Shows the specified played to the player.
