@@ -1,0 +1,1 @@
+Returns an `IEnumerable<int>` containing the Player IDs of every player currently hidden from the player.
