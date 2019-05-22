@@ -1,0 +1,1 @@
+Hides the specified player from the player.
